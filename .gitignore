@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+
+# Databricks
+.DS_Store
+.databricks/
+.databricks/logs/
+*.dbc
+*.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+*.DS_Store
+
+# Git
+.git/
+
+# Logs
+*.log
+logs/
+
+# Virtual Environment
+.venv/
+venv/
+env/
